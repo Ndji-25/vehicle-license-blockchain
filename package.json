@@ -1,0 +1,25 @@
+{
+  "name": "vehicle-license-blockchain",
+  "version": "1.0.0",
+  "description": "Blockchain-based Vehicle License Disc Verification System for Zambia",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ndji-25/vehicle-license-blockchain.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ndji-25/vehicle-license-blockchain/issues"
+  },
+  "homepage": "https://github.com/Ndji-25/vehicle-license-blockchain#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "hardhat": "^2.28.6"
+  }
+}

@@ -1,0 +1,10 @@
+// Show deployed contract address
+await licenseRegistry.deployed();
+// Wait for deployment
+const licenseRegistry = await LicenseRegistry.deploy();
+// Deploy the contract
+const LicenseRegistry = await ethers.getContractFactory("LicenseRegistry");
+// Get the contract factory
+await ethers.provider.getBlockNumber()
+console.log(blockNumber);npx hardhat console --network ganache
+const blockNumber = await ethers.provider.getBlockNumber();
